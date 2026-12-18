@@ -1,1 +1,7 @@
 # Mia Projectos
+# button = you click it , then it does stuff
+from tkinter import *
+window = TK()
+button = button(window,text='Click me, please!!!') 
+button.pack()
+window.mainloop()
