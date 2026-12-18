@@ -1,0 +1,9 @@
+#conversor fahrenhet a celsius
+temp_f=float(input("temperatura en fahrenheit:"))
+temp_c=(temp_f-32)/1.8
+print(temp_f,"°F son", temp_c,"°C")
+
+#conversor celsius a fahrenhet 
+temp_c=float(input("temperatura en celcius:"))
+temp_f=temp_c*1.8+32
+print(temp_c,"°C son",temp_f,"°F")
