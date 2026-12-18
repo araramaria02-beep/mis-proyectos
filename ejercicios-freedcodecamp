@@ -2,6 +2,12 @@
 # button = you click it , then it does stuff
 from tkinter import *
 window = TK()
+button.config(comman=click) #performs call back of function
+button.config(font=('Ink Free',50,'bold'))
+button.config(bg='#34ebcc')
+button.config(fg='#eb34ae')
+button.config(activebackground='#eb34ae')
+button.config(activeforeground='#34ebcc')
 button = button(window,text='Click me, please!!!') 
 button.pack()
 window.mainloop()
